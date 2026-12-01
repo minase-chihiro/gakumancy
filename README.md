@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://gakumancy.com"><img alt="官网" src="https://img.shields.io/badge/官网-gakumancy.com-111416?style=flat-square"></a>
-<a href="CHANGELOG.md"><img alt="最新版本" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fminase-chihiro%2Fgakumancy%2Fmain%2Fversion.json&query=%24.version&label=最新版本&color=E0503A&style=flat-square"></a>
+<a href="CHANGELOG.md"><img alt="最新版本" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fminase-chihiro%2Fgakumancy%2Fmain%2Fversion.json&query=%24.version&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=E0503A&style=flat-square"></a>
 <img alt="Windows" src="https://img.shields.io/badge/Windows-11-5E6E72?style=flat-square">
 <img alt="DMM GAME PLAYER" src="https://img.shields.io/badge/DMM_GAME_PLAYER-PC_版-5E6E72?style=flat-square">
 <a href="https://t.me/+Z3P77NRN5VgxYTNl"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-加入群聊-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
