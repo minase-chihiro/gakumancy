@@ -1,0 +1,29 @@
+name: 问题反馈
+description: 运行出错、卡住或结果不对
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请不要在这里贴出密码、邮箱验证码、许可证文件或游戏账号信息。需要日志时，在 Launcher 的“诊断”页导出诊断包，发邮件到 support@gakumancy.com。
+  - type: input
+    id: version
+    attributes:
+      label: Launcher 版本
+      placeholder: 例如 1.0.16
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 哪个功能
+      options: [日常, 育成, 研修与偶像之路, 竞技场, 账号与套餐, 安装与更新, 其他]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 做了什么操作、看到了什么、本来应该怎样。截图很有帮助。
+    validations:
+      required: true
