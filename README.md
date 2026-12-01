@@ -1,25 +1,60 @@
 <div align="center">
 
-<a href="https://gakumancy.com"><img src="assets/banner.png" alt="Gakumancy — 学马仕桌面助手：你不在的时候，日常也在继续。" width="100%"></a>
+<img src="assets/icon.png" width="128" alt="Gakumancy">
 
-<p>
+# Gakumancy
+
+《学园偶像大师》（学马仕／学マス）DMM PC 版桌面助手
+
 <a href="https://gakumancy.com"><img alt="官网" src="https://img.shields.io/badge/官网-gakumancy.com-111416?style=flat-square"></a>
 <a href="CHANGELOG.md"><img alt="最新版本" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fminase-chihiro%2Fgakumancy%2Fmain%2Fversion.json&query=%24.version&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=E0503A&style=flat-square"></a>
-<img alt="Windows" src="https://img.shields.io/badge/Windows-11-5E6E72?style=flat-square">
-<img alt="DMM GAME PLAYER" src="https://img.shields.io/badge/DMM_GAME_PLAYER-PC_版-5E6E72?style=flat-square">
-<a href="https://t.me/+Z3P77NRN5VgxYTNl"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-加入群聊-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
-<a href="https://discord.gg/MjfDURtsc"><img alt="Discord" src="https://img.shields.io/badge/Discord-加入-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
-</p>
+<img alt="platform" src="https://img.shields.io/badge/platform-Windows-5E6E72?style=flat-square">
+<a href="https://t.me/+Z3P77NRN5VgxYTNl"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-群聊-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
+<a href="https://discord.gg/MjfDURtsc"><img alt="Discord" src="https://img.shields.io/badge/Discord-群聊-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
 
-**[下载](https://gakumancy.com/#download)** · **[套餐](https://gakumancy.com/#plans)** · **[更新记录](CHANGELOG.md)** · **[反馈](https://github.com/minase-chihiro/gakumancy/issues/new/choose)**
+**简体中文** | [日本語](#日本語) | [English](#english)
+
+下载：[官网](https://gakumancy.com/#download)　更新记录：[CHANGELOG](CHANGELOG.md)　反馈：[Issues](https://github.com/minase-chihiro/gakumancy/issues/new/choose)
 
 </div>
 
-<br>
+本仓库只用于发布介绍、更新记录和收集反馈，不含程序代码。
 
-**Gakumancy** 是《学园偶像大师》（学马仕／学マス／Gakuen Idolmaster）DMM PC 版的 Windows 桌面助手。打开 Launcher，勾选要做的事，点一次运行：一键日常、自动育成、研修与偶像之路，都在一个窗口里完成。
+## 功能简介
 
-> 这个仓库只放介绍、更新记录和反馈入口，不包含程序代码。安装包只在[官网](https://gakumancy.com/#download)提供。
+- **日常**：邮箱、活动费、工作派遣、每日兑换免费刷新、免费商品、通行证、社团、任务奖励。可以勾选和调整顺序，每项显示执行结果
+- **每日／每周小任务**：金币兑换、支援卡升级、友情币扭蛋，做到任务完成为止。金币有单次上限，不使用钻石
+- **育成**：选好偶像卡和模式，从开局跑到结算。断线或中断后接着当前进度继续
+- **育成编排**：多张卡、多个模式、指定局数排成队列，按顺序跑完
+- **研修、偶像之路**：未完成的关卡依次挑战
+- **批量交流**、**竞技场**
+- **数据与规划**：资源、持有偶像卡，支援卡升级规划
+- **Master 出牌**（Beta）：Master 套餐使用的出牌策略
+- AP 不足时自动使用 AP 饮料（可关闭）；运行中可查看进度、随时停止；任务结束时发送 Windows 通知
+
+## 界面
+
+![日常](assets/daily.png)
+
+![工具箱](assets/tools.png)
+
+## 套餐
+
+| 套餐 | 内容 |
+| --- | --- |
+| Free | 日常、每日 3 局自动育成、中断后继续育成 |
+| Pro | Free 全部内容，不限育成局数、育成编排、研修、偶像之路、交流、竞技场 |
+| Master | Pro 全部内容，Master 出牌（Beta） |
+
+价格和有效期见[官网](https://gakumancy.com/#plans)。
+
+## 下载安装
+
+1. 在 [gakumancy.com](https://gakumancy.com) 注册登录，下载安装包
+2. 安装后打开 Launcher，按引导选择游戏目录（`gakumas.exe` 所在文件夹）和 DMM GAME PLAYER
+3. 点击“启动游戏”，进入主页后在“日常”或“育成”页运行
+
+需要 Windows 11、DMM GAME PLAYER 和学马仕 PC 版。
 
 ## 最新版本
 
@@ -29,93 +64,36 @@
 新增 AP 不足时自动使用 AP 饮料（默认开启，可在设置中关闭）；Master 策略标注为 Beta；修复 Master 育成偶发中断，以及异常退出后残留临时文件。
 <!-- latest:end -->
 
-<sub>这一栏由仓库每天从官网同步，有新版本时会同时发布 [Release](https://github.com/minase-chihiro/gakumancy/releases)。点右上角 Watch → Custom → Releases 就能收到更新通知。</sub>
-
-## 能做什么
-
-<img src="assets/features.png" alt="一键日常、自动育成、研修与偶像之路、出牌" width="100%">
-
-| | |
-| --- | --- |
-| **一键日常** | 邮箱、活动费、工作、每日兑换刷新、免费商品、通行证、社团、任务奖励。勾选、排序，点一次运行，每项结果写在旁边。 |
-| **自动育成** | 选好偶像和模式，从开局跑到结算；断线或中断后可以接着跑。AP 不够时可自动用 AP 饮料（可关闭）。 |
-| **育成编排** | 把不同偶像、模式和局数排进同一个队列，按顺序执行。 |
-| **研修与偶像之路** | 没走完的研修和偶像之路一键走完，交流可以批量进行。 |
-| **数据与规划** | 按偶像查看持有的卡，为每张卡定好特训和才能开花目标。 |
-| **Master 出牌（Beta）** | Master 套餐提供更智能的出牌策略。 |
-
-<table>
-<tr>
-<td width="33%"><img src="assets/daily-0.1.3.webp" alt="Gakumancy 一键日常页面"><br><sub><b>日常</b> · 勾选项目，查看每一项的结果</sub></td>
-<td width="33%"><img src="assets/produce-0.1.3.webp" alt="Gakumancy 育成编排页面"><br><sub><b>育成编排</b> · 多项育成排进同一队列</sub></td>
-<td width="33%"><img src="assets/tools-0.1.3.webp" alt="Gakumancy 工具箱：研修、偶像之路、批量交流"><br><sub><b>工具箱</b> · 研修、偶像之路、批量交流</sub></td>
-</tr>
-</table>
-
-<sub>截图来自 Launcher 早期版本，与当前界面略有不同。</sub>
-
-## 套餐
-
-| | 适合 | 包含 |
-| --- | --- | --- |
-| **Free** | 日常和单局育成 | 一键日常 · 每日 3 局自动育成 · 中断后继续育成 |
-| **Pro** | 连续育成和批量挑战 | Free 的全部内容 · 不限自动育成局数 · 多角色育成编排 · 研修、偶像之路、交流和竞技场 |
-| **Master** | 更高的考试名次 | Pro 的全部内容 · 更智能的出牌策略（Beta） |
-
-价格、有效期和每日额度以[官网](https://gakumancy.com/#plans)为准。
-
-## 开始使用
-
-1. 在 [gakumancy.com](https://gakumancy.com) 注册并登录，下载 Windows 安装包。
-2. 安装后打开 Launcher，按引导选好游戏目录和 DMM GAME PLAYER。
-3. 点“启动游戏”，进入主页后到“日常”或“育成”页开始运行。
-
-运行环境：Windows 11 · DMM GAME PLAYER · 学马仕 PC 版。
+这一节每天从官网同步。有新版本时会发布 [Release](https://github.com/minase-chihiro/gakumancy/releases)，在右上角 Watch → Custom 勾选 Releases 可以收到通知。
 
 ## 常见问题
 
-<details>
-<summary><b>需要一直开着游戏吗？</b></summary>
+**运行时游戏要开着吗？**
+要。Launcher 可以代为启动和退出游戏。
 
-需要。Gakumancy 通过 PC 版游戏完成操作，运行时游戏要开着；Launcher 可以帮你启动和退出游戏。
-</details>
+**支持手机版吗？**
+不支持，只支持 DMM GAME PLAYER 上的 PC 版。
 
-<details>
-<summary><b>支持手机版或其他平台吗？</b></summary>
+**游戏更新后还能用吗？**
+每个版本写明了适配的游戏版本。游戏更新后，等 Launcher 推送新版本再用。
 
-目前只支持 DMM GAME PLAYER 上的 Windows PC 版。
-</details>
+**出问题怎么办？**
+到 [Issues](https://github.com/minase-chihiro/gakumancy/issues/new/choose) 或群里反馈。不要公开贴出密码、验证码或许可证文件；需要日志时，在 Launcher 的诊断页导出诊断包，发到 support@gakumancy.com。
 
-<details>
-<summary><b>会花掉钻石吗？</b></summary>
+## 注意事项
 
-不会。日常从不使用钻石。“每日／每周小任务”会用金币做兑换和升级，每次运行有金币上限，也可以不勾选；单次育成在 AP 不够时会用 AP 饮料，可在设置里关闭。
-</details>
-
-<details>
-<summary><b>游戏更新后还能用吗？</b></summary>
-
-每个版本都写明适配的游戏版本（见上方“最新版本”）。游戏更新后，请等 Launcher 推送适配的新版本。
-</details>
-
-<details>
-<summary><b>遇到问题怎么办？</b></summary>
-
-在 [Issues](https://github.com/minase-chihiro/gakumancy/issues/new/choose) 反馈，或到 [Telegram](https://t.me/+Z3P77NRN5VgxYTNl)／[Discord](https://discord.gg/MjfDURtsc) 群里问。请不要公开贴出密码、验证码或许可证文件；需要日志时，用 Launcher 的诊断页导出诊断包，发邮件到 support@gakumancy.com。
-</details>
-
-## 日本語
-
-**Gakumancy** は『学園アイドルマスター』（学マス）DMM PC 版向けの Windows デスクトップアシスタントです。デイリーの一括受け取り、プロデュースの自動実行と予約、研修・アイドルへの道をワンクリックで。ダウンロードは [gakumancy.com](https://gakumancy.com) から。現在の表示言語は中国語のみです。
-
-## English
-
-**Gakumancy** is a Windows desktop assistant for *Gakuen Idolmaster* (学マス, DMM PC version): one-click dailies, automated and queued produce runs, and one-click training and Idol Road. Download from [gakumancy.com](https://gakumancy.com). The app is currently in Chinese only.
+Gakumancy 是非官方第三方工具，与《学园偶像大师》的开发商、运营商及版权方无关。使用第三方工具可能违反游戏的服务条款，请自行判断并承担风险。游戏名称、画面和素材的权利归各自权利人所有。
 
 ## 联系
 
-官方 official@gakumancy.com · 技术支持 support@gakumancy.com · [Telegram](https://t.me/+Z3P77NRN5VgxYTNl) · [Discord](https://discord.gg/MjfDURtsc)
+- 官方：official@gakumancy.com
+- 技术支持：support@gakumancy.com
+- 群聊：[Telegram](https://t.me/+Z3P77NRN5VgxYTNl)、[Discord](https://discord.gg/MjfDURtsc)
 
----
+## 日本語
 
-<sub>Gakumancy 是非官方的第三方工具，与《学园偶像大师》的开发商、运营商及版权方无关。游戏名称、画面和素材的权利归各自权利人所有。本仓库的文字与图片保留所有权利。</sub>
+『学園アイドルマスター』（学マス）DMM PC 版向けの Windows 用デスクトップアシスタントです。デイリー、プロデュースの自動実行と予約、研修・アイドルへの道に対応しています。ダウンロードは [gakumancy.com](https://gakumancy.com) から。アプリの表示は中国語のみです。
+
+## English
+
+A Windows desktop assistant for *Gakuen Idolmaster* (DMM PC version). It handles dailies, runs and queues produces, and clears training and Idol Road stages. Download from [gakumancy.com](https://gakumancy.com). The app is in Chinese only.
