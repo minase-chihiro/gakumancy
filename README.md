@@ -7,18 +7,18 @@
 《学园偶像大师》（学马仕／学マス）DMM PC 版桌面助手
 
 <a href="https://gakumancy.com"><img alt="官网" src="https://img.shields.io/badge/官网-gakumancy.com-111416?style=flat-square"></a>
-<a href="CHANGELOG.md"><img alt="最新版本" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fminase-chihiro%2Fgakumancy%2Fmain%2Fversion.json&query=%24.version&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=E0503A&style=flat-square"></a>
+<a href="https://gakumancy.com/#download"><img alt="最新版本" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fminase-chihiro%2Fgakumancy%2Fmain%2Fversion.json&query=%24.version&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=E0503A&style=flat-square"></a>
 <img alt="platform" src="https://img.shields.io/badge/platform-Windows-5E6E72?style=flat-square">
 <a href="https://t.me/+Z3P77NRN5VgxYTNl"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-群聊-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
 <a href="https://discord.gg/MjfDURtsc"><img alt="Discord" src="https://img.shields.io/badge/Discord-群聊-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
 
 **简体中文** | [日本語](#日本語) | [English](#english)
 
-下载：[官网](https://gakumancy.com/#download)　更新记录：[CHANGELOG](CHANGELOG.md)　反馈：[Issues](https://github.com/minase-chihiro/gakumancy/issues/new/choose)
+下载：[官网](https://gakumancy.com/#download)　反馈：[Issues](https://github.com/minase-chihiro/gakumancy/issues/new/choose)
 
 </div>
 
-本仓库只用于发布介绍、更新记录和收集反馈，不含程序代码。
+本仓库只用于介绍和收集反馈，不含程序代码。
 
 ## 功能简介
 
@@ -34,9 +34,11 @@
 
 ## 界面
 
-![日常](assets/daily.png)
+![主页](assets/home.png)
 
-![工具箱](assets/tools.png)
+![育成](assets/produce.png)
+
+![数据与规划](assets/data.png)
 
 ## 套餐
 
@@ -56,16 +58,6 @@
 
 需要 Windows 11、DMM GAME PLAYER 和学马仕 PC 版。
 
-## 最新版本
-
-<!-- latest:start -->
-**1.0.15** · 2026-11-29 · 适配游戏版本 3.6.1
-
-新增 AP 不足时自动使用 AP 饮料（默认开启，可在设置中关闭）；Master 策略标注为 Beta；修复 Master 育成偶发中断，以及异常退出后残留临时文件。
-<!-- latest:end -->
-
-这一节每天从官网同步。有新版本时会发布 [Release](https://github.com/minase-chihiro/gakumancy/releases)，在右上角 Watch → Custom 勾选 Releases 可以收到通知。
-
 ## 常见问题
 
 **运行时游戏要开着吗？**
@@ -75,7 +67,7 @@
 不支持，只支持 DMM GAME PLAYER 上的 PC 版。
 
 **游戏更新后还能用吗？**
-每个版本写明了适配的游戏版本。游戏更新后，等 Launcher 推送新版本再用。
+游戏更新后，等 Launcher 推送适配的新版本再用。
 
 **出问题怎么办？**
 到 [Issues](https://github.com/minase-chihiro/gakumancy/issues/new/choose) 或群里反馈。不要公开贴出密码、验证码或许可证文件；需要日志时，在 Launcher 的诊断页导出诊断包，发到 support@gakumancy.com。
